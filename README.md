@@ -1,12 +1,12 @@
 <!-- Header animato -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Pointer%20Srl&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20semplice%20per%20gestire%20meglio&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Pointer%20Srl&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Soluzioni%20evolute%20per%20il%20punto%20cassa&descAlignY=55&descSize=18" width="100%"/>
 </p>
 
 <!-- Typing animation -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=667EEA&center=true&vCenter=true&random=false&width=600&lines=Software+House+per+Punti+Cassa;Soluzioni+Horeca+%7C+Retail+%7C+Artigianato;Eliminare+la+complessit%C3%A0%2C+la+nostra+missione" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=667EEA&center=true&vCenter=true&random=false&width=600&lines=Software+House+per+Punti+Cassa;Ristorazione+%7C+Retail+%7C+Artigianato+%7C+Altro;Eliminare+la+complessit%C3%A0%2C+la+nostra+missione" alt="Typing SVG" />
   </a>
 </p>
 
