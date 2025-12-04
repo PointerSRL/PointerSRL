@@ -38,7 +38,7 @@ Siamo una **Software House italiana** specializzata nello sviluppo di **soluzion
 
 La nostra missione è chiara: **eliminare la complessità della gestione del tuo locale**.
 
-Offriamo strumenti **intuitivi**, **scalabili** e **pronti ad evolvere** con le esigenze del settore **Horeca**, **Retail** e **Artigianato**.
+Offriamo strumenti **intuitivi**, **scalabili** e **pronti ad evolvere** con le esigenze del settore **Ristorazioni**, **Retail**, **Artigianato** ed **Altro**.
 
 <br clear="right"/>
 
@@ -157,7 +157,7 @@ Offriamo strumenti **intuitivi**, **scalabili** e **pronti ad evolvere** con le 
 </p>
 
 <p align="center">
-  <b>Pointer Srl</b> — Software semplice per gestire meglio
+  <b>Pointer Srl</b> — Soluzioni evolute per il punto cassa
   <br>
   <sub>Made with ❤️ in Italia</sub>
 </p>
